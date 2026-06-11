@@ -1,0 +1,6 @@
+{
+  "name": "Análise Teológica e Contos Modernos",
+  "description": "Análise de passagens bíblicas sob a ótica da teologia histórica integrada a contos fictícios contemporâneos que ilustram seus princípios centrais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
